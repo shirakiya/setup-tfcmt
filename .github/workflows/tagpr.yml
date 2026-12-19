@@ -28,6 +28,6 @@ jobs:
         # Configure Git to use gh, which reads GITHUB_TOKEN from the tagpr step's environment.
         # --hostname selects github.com; --force allows setup without credentials in this step.
         run: gh auth setup-git --hostname github.com --force
-      - uses: Songmu/tagpr@047aec4b6c0ce166f52958b5a97f5a3d927fd65b # v1.22.0
+      - uses: Songmu/tagpr@73186501bab29a71f1a712b7b2268ee84ba29ed4 # v1.22.1
         env:
           GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
